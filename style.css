@@ -1,0 +1,25 @@
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#fff7fb;color:#222;line-height:1.6}
+header{display:flex;justify-content:space-between;align-items:center;padding:15px 8%;background:white;position:sticky;top:0;box-shadow:0 2px 10px rgba(0,0,0,.06);z-index:10;flex-wrap:wrap;gap:10px}
+.logo{text-decoration:none;font-weight:900;font-size:22px;color:#7c3aed}.logo span{color:#ec4899}
+nav a{margin-left:12px;text-decoration:none;color:#333;font-weight:700;font-size:13px}
+nav a.active{color:#7c3aed;border-bottom:2px solid #7c3aed}
+.btn{padding:12px 24px;background:linear-gradient(90deg,#7c3aed,#ec4899);color:white;text-decoration:none;border-radius:30px;font-weight:700;display:inline-block;border:none;cursor:pointer}
+.btn2{background:white;color:#7c3aed;border:2px solid #7c3aed}.btn.full,.full{width:100%;margin:5px 0}
+section{padding:50px 8%}
+.hero{display:flex;flex-wrap:wrap;gap:30px;padding:60px 8%;background:linear-gradient(120deg,#fdf2f8,#f3e8ff);align-items:center}
+.hero>div{flex:1;min-width:300px}.badge{background:white;color:#7c3aed;padding:7px 14px;border-radius:20px;font-weight:700;font-size:12px}
+.hero h1{font-size:42px;margin:15px 0;line-height:1.1}.hero h1 span{color:#7c3aed}.subtitle{font-weight:700;color:#444}.small{font-size:13px;color:#666;margin-top:12px}
+.hero-img{text-align:center}.hero-img img{width:320px;height:320px;object-fit:cover;border-radius:50%;border:6px solid #7c3aed}
+.center{text-align:center}.center-box{max-width:780px;margin:15px auto;text-align:center;color:#555}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-top:20px}
+.card{background:white;padding:22px;border-radius:18px;box-shadow:0 5px 18px rgba(0,0,0,.06)}
+.project-img{width:100%;border-radius:12px;margin-bottom:12px}
+.tag{display:inline-block;background:#fdf2f8;color:#be185d;padding:5px 12px;border-radius:20px;font-size:12px;font-weight:700}
+.price{color:#7c3aed;font-size:22px;font-weight:900}.purple{color:#7c3aed;font-weight:700}
+.skill-box{max-width:800px;margin:25px auto;background:white;padding:30px;border-radius:20px}
+.bar{background:#f3e8ff;height:10px;border-radius:20px;margin:6px 0 14px;overflow:hidden}.bar span{display:block;height:100%;background:linear-gradient(90deg,#7c3aed,#ec4899)}
+.quiz-box{max-width:600px;margin:30px auto;background:#f3e8ff;padding:25px;border-radius:20px;text-align:center}
+.contact-box{max-width:550px;margin:25px auto;background:#fdf2f8;padding:25px;border-radius:18px}
+input,textarea,select{width:100%;padding:13px;border:1px solid #ddd;border-radius:12px;margin:8px 0 14px}
+footer{background:#2e1065;color:white;padding:30px;text-align:center}

@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mara's Store - Amarachi Sarah Edem</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <a href="index.html" class="logo">Amarachi <span>Edem</span></a>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="skills.html">Skills</a>
+            <a href="projects.html">Projects</a>
+            <a href="shop.html" class="active">Mara's Store 🛒</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+    <section style="background:#fdf2f8">
+        <h2 class="center">👠 Mara's Store - Shop Now</h2>
+        <p class="center">Quality Shoes for Every You • Trendy • Affordable • Fast Delivery in Enugu</p>
+        <div class="grid">
+
+            <div class="card">
+                <img src="heels-3.jpg" class="project-img">
+                <h3>1. Rhinestone Block Heel Mules</h3>
+                <p>Black • Blue • Gold. Elegant, comfortable.</p>
+                <p><b>Price: <span class="price">₦18,500</span></b> <s>₦25,000</s></p>
+                <p>Sizes 37-42</p><label>Colour</label><select id="c1">
+                    <option>Black</option>
+                    <option>Blue</option>
+                    <option>Gold</option>
+                </select><label>Size</label><select id="s1">
+                    <option>37</option>
+                    <option>38</option>
+                    <option>39</option>
+                    <option>40</option>
+                    <option>41</option>
+                    <option>42</option>
+                </select>
+                <button onclick="orderProduct('Rhinestone Block Heel Mules',18500,'c1','s1')" class="btn full">Order on
+                    WhatsApp
+                </button>
+            </div>
+
+            <div class="card">
+                <img src="sandle9.jpg" class="project-img">
+                <h3>2. Strappy Square-Toe Heels</h3>
+                <p>Nude • Gold • Silver • Black • Red. Classy strappy.</p>
+                <p><b>Price: <span class="price">₦22,000</span></b> <s>₦28,000</s></p>
+                <p>Sizes 37-42</p><label>Colour</label><select id="c2">
+                    <option>Nude</option>
+                    <option>Gold</option>
+                    <option>Silver</option>
+                    <option>Black</option>
+                    <option>Red</option>
+                </select><label>Size</label><select id="s2">
+                    <option>37</option>
+                    <option>38</option>
+                    <option>39</option>
+                    <option>40</option>
+                    <option>41</option>
+                    <option>42</option>
+                </select>
+                <button onclick="orderProduct('Strappy Square-Toe Heels',22000,'c2','s2')" class="btn full">Order on
+                    WhatsApp
+                </button>
+            </div>
+
+            <div class="card">
+                <img src="sandle7.jpg" class="project-img">
+                <h3>3. Leaf Vine Heels - 3715</h3>
+                <p>Wine • Silver • Gold • Black. Beautiful leaf vine.</p>
+                <p><b>Price: <span class="price">₦20,500</span></b> <s>₦27,000</s></p>
+                <p>Sizes 37-42</p>
+                <label>Colour</label>
+                <select id="c3">
+                    <option>Wine</option>
+                    <option>Silver</option>
+                    <option>Gold</option>
+                    <option>Black</option>
+                </select>
+                <label>Size</label>
+                <select id="s3">
+                    <option>37</option>
+                    <option>38</option>
+                    <option>39</option>
+                    <option>40</option>
+                    <option>41</option>
+                    <option>42</option>
+                </select>
+                <button onclick="orderProduct('Leaf Vine Heels 3715',20500,'c3','s3')" class="btn full">Order
+                    on WhatsApp
+                </button>
+            </div>
+
+            <div class="card">
+                <img src="open-heel.jpg" class="project-img">
+                <h3>4. Gold Tip Pumps - 93689-1</h3>
+                <p>Nude • Red • Black • Green • Navy Blue. Office classic.</p>
+                <p><b>Price: <span class="price">₦19,500</span></b> <s>₦26,000</s></p>
+                <p>Sizes 37-41</p><label>Colour</label><select id="c4">
+                    <option>Nude</option>
+                    <option>Red</option>
+                    <option>Black</option>
+                    <option>Green</option>
+                    <option>Navy Blue</option>
+                </select><label>Size</label><select id="s4">
+                    <option>37</option>
+                    <option>38</option>
+                    <option>39</option>
+                    <option>40</option>
+                    <option>41</option>
+                </select><button onclick="orderProduct('Gold Tip Pumps 93689-1',19500,'c4','s4')" class="btn full">Order
+                    on WhatsApp</button>
+            </div>
+
+            <div class="card"><img src="sneaker.jpg" class="project-img">
+                <h3>5. Gold Chain Sneakers - XY88</h3>
+                <p>Black Leopard • Brown • Wine. Comfortable slip-on.</p>
+                <p><b>Price: <span class="price">₦16,500</span></b> <s>₦22,000</s></p>
+                <p>Sizes 37-42</p>
+                <label>Colour</label>
+                <select id="c5">
+                    <option>Black Leopard</option>
+                    <option>Brown</option>
+                    <option>Wine</option>
+                </select>
+                <label>Size</label>
+                <select id="s5">
+                    <option>37</option>
+                    <option>38</option>
+                    <option>39</option>
+                    <option>40</option>
+                    <option>41</option>
+                    <option>42</option>
+                </select>
+                <button onclick="orderProduct('Gold Chain Sneakers XY88',16500,'c5','s5')" class="btn full">Order on
+                    WhatsApp
+                </button>
+            </div>
+
+            <div class="card">
+                <img src="sneaker-.jpg" class="project-img">
+                <h3>6.Gold chain sneakers - XY88</h3>
+                <p>White . Silver . Cream . comfortable slip-on.</p>
+                <p><b>price: <span class="price">18,500</span></b> <s>#25,000</s></p>
+                <p>
+                    <lable>colour</label>
+                        <select id="c6">
+                            <option>White</option>
+                            <option>sliver</option>
+                            <option>Cream</option>
+                        </select><label>Size</label>
+                        <select id="s6">
+                            <option>37</option>
+                            <option>38</option>
+                            <option>39</option>
+                            <option>40</option>
+                            <option>41</option>
+                            <option>42</option>
+                        </select>
+                        <Order onclick="orderproduct('white Sneakers XY88',18500,'C6','s6')" class="btn full">Order
+                            on WhatsApp
+                            </button>
+            </div>
+
+            <p class="center small">✅ Secure Shopping • 🚚 Fast Delivery • 💯 Top Quality • 📍 Enugu</p>
+    </section>
+    <footer>© 2026 Mara's Store • Amarachi Sarah Edem</footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
